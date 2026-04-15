@@ -1,0 +1,92 @@
+# ========================
+# Entornos virtuales
+# ========================
+venv/
+.venv/
+env/
+ENV/
+
+# ========================
+# Variables de entorno (SECRETOS - NUNCA subir)
+# ========================
+.env
+.env.local
+.env.production
+.env.*.local
+
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ========================
+# Archivos de logs
+# ========================
+*.log
+
+# ========================
+# Base de datos local
+# ========================
+*.sqlite3
+*.db
+
+# ========================
+# Docker
+# ========================
+docker-compose.override.yml
+
+# ========================
+# IDEs y editores
+# ========================
+.idea/
+.vscode/
+*.code-workspace
+
+# ========================
+# Sistema operativo
+# ========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# ========================
+# Testing y coverage
+# ========================
+.coverage
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+
+# ========================
+# Archivos temporales
+# ========================
+*.bak
+*.swp
+*.tmp
+*.old
+*.orig
+*.rej
+*.swo
+*.swn
+*~
+
+# ========================
+# Imágenes subidas por usuarios (contenido dinámico)
+# ========================
+static/images/*
+!static/images/.gitkeep
+
+# ========================
+# Gemini / AI tools
+# ========================
+.gemini/
